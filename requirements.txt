@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+qdrant-client
+pymupdf
+python-docx
+trafilatura
+rank-bm25
+httpx
+requests
+streamlit
+pydantic-settings
+cryptography
+pytest
